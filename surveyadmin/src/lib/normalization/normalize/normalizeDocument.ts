@@ -29,6 +29,7 @@ import {
 } from "@devographics/types";
 import difference from "lodash/difference";
 import { fetchEntitiesNormalization } from "./getEntitiesNormalizationQuery";
+import { getEditionQuestionObjects } from "./lookups";
 
 /*
 
@@ -253,7 +254,6 @@ const normalizeResponse = async (
   // we don't count that towards keeping or discarding the operation
   const beforeSteps = [
     "copyFields",
-    "setUuid",
     "handleLocale",
     "normalizeCountryField",
     // "normalizeSourceField",
@@ -270,34 +270,26 @@ const normalizeResponse = async (
   }
 
   // loop over all survey questions and normalize (or just copy over) values
-  for (const section of edition.sections) {
-    for (const question of section.questions) {
-      const questionObject = getQuestionObject({
-        survey,
-        edition,
+  const questionObjects = getEditionQuestionObjects({ survey, edition });
+  for (const { section, questionObject } of questionObjects) {
+    const { rawPaths, normPaths } = questionObject;
+    if (rawPaths && normPaths) {
+      const result = await normalizeField({
+        ...normalizationParams,
+        questionObject,
         section,
-        question,
+        normResp,
       });
-
-      const { rawPaths, normPaths } = questionObject;
-      if (rawPaths && normPaths) {
-        const result = await normalizeField({
-          ...normalizationParams,
-          questionObject,
-          section,
-          normResp,
-        });
-        normResp = result.normalizedResponse;
-        // concatenate with normalized fields, comment fields, etc. from this field normalization
-        for (const fieldType of Object.keys(fields)) {
-          fields[fieldType] = [...fields[fieldType], ...result[fieldType]];
-        }
-        // keep track of whether this normalizeField has actually modified the response
-        modifiedArray.push(result.modified);
-      } else {
-        // some questions (such as intro text, notes, etc.
-        // do not have db data associated with them; just skip them
+      normResp = result.normalizedResponse;
+      // concatenate with normalized fields, comment fields, etc. from this field normalization
+      for (const fieldType of Object.keys(fields)) {
+        fields[fieldType] = [...fields[fieldType], ...result[fieldType]];
       }
+      // keep track of whether this normalizeField has actually modified the response
+      modifiedArray.push(result.modified);
+    } else {
+      // some questions (such as intro text, notes, etc.
+      // do not have db data associated with them; just skip them
     }
   }
 
