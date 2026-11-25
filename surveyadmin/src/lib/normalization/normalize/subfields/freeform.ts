@@ -26,6 +26,7 @@ import {
 } from "../normalizeField";
 import { QuestionTemplateOutput } from "@devographics/types";
 import { getCustomNormalizationsCollection } from "@devographics/mongo";
+import { getResponseCustomNormalizations } from "../lookups";
 
 // TODO: do this better
 // currently the textList template is the only one that supports multiple
@@ -75,9 +76,11 @@ export const freeform: SubfieldProcessFunction = async ({
 
   const modifiedFields: FieldLogItem[] = [];
 
-  const allAnswersCustomNormalizations = customNormalizations.filter(
-    (c) => c.responseId === response._id && c.questionId === questionObject.id,
-  );
+  const allAnswersCustomNormalizations = getResponseCustomNormalizations({
+    customNormalizations,
+    responseId: response._id,
+    questionId: questionObject.id,
+  });
 
   const { rawPaths, normPaths } = getQuestionPaths(questionObject);
 

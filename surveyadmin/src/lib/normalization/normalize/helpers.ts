@@ -1,3 +1,4 @@
+import { getEntitiesById } from "./lookups";
 // import { getSetting, runGraphQL, logToFile } from 'meteor/vulcan:core';
 import sortBy from "lodash/sortBy.js";
 import isEmpty from "lodash/isEmpty.js";
@@ -57,7 +58,7 @@ Extract matching tokens from a string
 */
 const enableLimit = false;
 export const stringLimit = enableLimit ? 170 : 1000; // max length of string to try and find tokens in
-export const rulesLimit = 4000; // max number of rules to try and match for any given string
+export const rulesLimit = 5000; // max number of rules to try and match for any given string
 
 /*
 
@@ -320,19 +321,16 @@ e.g. ['safari', 'subgrid'] =>
 
 */
 export const getParentIds = (tokenIds: string[], entities: Entity[]) => {
+  const entitiesById = getEntitiesById(entities);
   const parentIds: string[] = [];
   for (const tokenId of tokenIds) {
     let keepGoing = true;
     let currentEntityId = tokenId;
 
     while (keepGoing) {
-      const currentEntity = entities.find(
-        (entity) => entity.id === currentEntityId,
-      );
+      const currentEntity = entitiesById.get(currentEntityId);
       const parentEntityId = currentEntity?.parentId;
-      const parentEntity =
-        parentEntityId &&
-        entities.find((entity) => entity.id === parentEntityId);
+      const parentEntity = parentEntityId && entitiesById.get(parentEntityId);
       if (parentEntity) {
         parentIds.push(parentEntity.id);
         currentEntityId = parentEntity.id;
