@@ -23,11 +23,11 @@
     "@devographics/templates": "workspace:^1.0.0",
     "@devographics/types": "workspace:^1.0.0",
     "@hapi/iron": "7.0.1",
-    "@next/env": "16.0.10",
+    "@next/env": "16.4.5",
     "@picocss/pico": "^2.1.1",
-    "@sentry/nextjs": "^10.30.0",
-    "@sentry/node": "^10.30.0",
-    "@sentry/react": "^10.30.0",
+    "@sentry/nextjs": "^10.78.0",
+    "@sentry/node": "^10.78.0",
+    "@sentry/react": "^10.78.0",
     "@tanstack/react-query": "^5.90.12",
     "@uidotdev/usehooks": "^2.4.1",
     "@vercel/analytics": "^1.6.1",
@@ -42,7 +42,7 @@
     "lodash": "^4.18.1",
     "nanoid": "^5.1.6",
     "new-github-issue-url": "^1.1.0",
-    "next": "16.2.5",
+    "next": "16.4.5",
     "next-connect": "^1.0.0",
     "next-sitemap": "^4.2.3",
     "node-cache": "^5.1.2",
@@ -65,7 +65,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.28.5",
-    "@sentry/types": "^10.30.0",
+    "@sentry/types": "^10.78.0",
     "@tanstack/eslint-plugin-query": "^5.91.2",
     "@types/express": "^5.0.6",
     "@types/lodash": "^4.17.21",
@@ -88,7 +88,7 @@
     "webpack": "^5.106.2"
   },
   "optionalDependencies": {
-    "eslint-config-next": "^16.0.10"
+    "eslint-config-next": "^16.4.5"
   },
   "peerDependencies": {
     "@babel/preset-env": "^7.28.5"
