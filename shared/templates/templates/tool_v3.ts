@@ -12,6 +12,9 @@ export const toolv3: TemplateFunction = options => {
             intlId: `options.features.${id}.short`
         })),
         optionsNamespace: 'experience',
+        // never heard < heard < used is an order, so correlations treat the question
+        // as one scale instead of three unrelated yes/no answers
+        optionsAreSequential: true,
         defaultSort: 'options',
         inputComponent: 'featurev3',
         followups: followups.featurev3,

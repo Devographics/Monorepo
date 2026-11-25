@@ -256,6 +256,21 @@ describe('asWholeQuestionVariable', () => {
     })
 })
 
+describe('experience scale (never heard < heard < used)', () => {
+    const question = makeQuestion({
+        options: [{ id: 'never_heard' }, { id: 'heard' }, { id: 'used' }],
+        optionsAreSequential: true
+    })
+
+    test('is one ordered variable, ranked in declared order', () => {
+        const docs = makeDocs(['used', 'never_heard', 'heard', 'used'])
+        const encoded = encodeQuestion(question, docs)!
+        expect(encoded.isOrdinal).toBe(true)
+        expect(encoded.values).toEqual(['never_heard', 'heard', 'used'])
+        expect(Array.from(encoded.codes)).toEqual([2, 0, 1, 2])
+    })
+})
+
 describe('encodeMultiValueQuestion', () => {
     test('expands options into binary selected/not-selected variables', () => {
         const question = makeQuestion({

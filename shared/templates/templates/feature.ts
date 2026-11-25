@@ -15,6 +15,9 @@ export const feature: TemplateFunction = options => {
             id,
             intlId: `options.features.${id}`
         })),
+        // never heard < heard < used is an order, so correlations treat the question
+        // as one scale instead of three unrelated yes/no answers
+        optionsAreSequential: true,
         defaultSort: 'options',
         ...options.question
     } as QuestionTemplateOutput
