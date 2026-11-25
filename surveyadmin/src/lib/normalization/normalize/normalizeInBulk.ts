@@ -7,7 +7,9 @@ import {
 } from "@devographics/mongo";
 import { fetchEntities } from "@devographics/fetch";
 import {
+  CustomNormalizationDocument,
   EditionMetadata,
+  Entity,
   ResponseDocument,
   SurveyMetadata,
 } from "@devographics/types";
@@ -23,6 +25,7 @@ import {
 import { runPostNormalizationOperations } from "../post-normalization";
 import { NO_MATCH } from "@devographics/constants";
 import { fetchEntitiesNormalization } from "./getEntitiesNormalizationQuery";
+import { EntityRule } from "./helpers";
 
 /*
 
@@ -43,7 +46,33 @@ interface NormalizeInBulkOption {
   verbose?: boolean;
   currentSegmentIndex?: number;
   totalSegments?: number;
+  // optionally pass in already-loaded data so it isn't re-fetched for every chunk
+  entities?: Entity[];
+  entityRules?: EntityRule[];
+  customNormalizations?: CustomNormalizationDocument[];
+  // write debug JSON files (options, bulk operations, results…) to LOGS_PATH
+  debugLogs?: boolean;
+  // when replacing entire documents, find them by _id (always indexed) instead
+  // of by responseId. Only safe when the edition's normalized responses were
+  // all deleted first, since older documents may have a different _id
+  replaceById?: boolean;
 }
+
+export const getCustomNormalizations = async ({
+  edition,
+  questionId,
+}: {
+  edition: EditionMetadata;
+  questionId?: string;
+}) => {
+  const customNormCollection = await getCustomNormalizationsCollection();
+  return await customNormCollection
+    .find({
+      editionId: edition.id,
+      ...(questionId ? { questionId } : {}),
+    })
+    .toArray();
+};
 
 /*
 
@@ -66,6 +95,8 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
     verbose = defaultVerbose,
     currentSegmentIndex,
     totalSegments,
+    debugLogs = false,
+    replaceById = false,
   } = options;
   const startAt = new Date();
   const timestamp = startAt.toISOString();
@@ -76,7 +107,9 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
     totalSegments &&
     Number(currentSegmentIndex) === Number(totalSegments);
 
-  await logToFile(`normalizeInBulk/${timestamp}/options.json`, options);
+  if (debugLogs) {
+    await logToFile(`normalizeInBulk/${timestamp}/options.json`, options);
+  }
 
   let progress = 0;
   const count = responses.length;
@@ -104,20 +137,19 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
 
   const bulkOperations: BulkOperation[] = [];
 
-  const { data: entities } = await fetchEntitiesNormalization();
-  const entityRules = generateEntityRules(entities);
+  const entities =
+    options.entities || (await fetchEntitiesNormalization()).data;
+  const entityRules = options.entityRules || generateEntityRules(entities);
 
-  await logToFile(`normalizeInBulk/${timestamp}/entityRules.json`, entityRules);
+  if (debugLogs) {
+    await logToFile(`normalizeInBulk/${timestamp}/entityRules.json`, entityRules);
+  }
 
   // console.log(JSON.stringify(selector, null, 2))
 
-  const customNormCollection = await getCustomNormalizationsCollection();
-  const customNormalizations = await customNormCollection
-    .find({
-      editionId: edition.id,
-      ...(questionId ? { questionId } : {}),
-    })
-    .toArray();
+  const customNormalizations =
+    options.customNormalizations ||
+    (await getCustomNormalizations({ edition, questionId }));
 
   // iterate over responses to populate bulkOperations array
   for (const response of responses) {
@@ -183,7 +215,10 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
         mutationResult.discardedCount++;
       } else {
         // add to bulk operations array
-        const { selector, modifier } = normalizationResult;
+        const { modifier } = normalizationResult;
+        const selector = replaceById
+          ? { _id: normalizationResult.responseId }
+          : normalizationResult.selector;
         const operations = getBulkOperations({
           selector,
           modifier,
@@ -212,10 +247,12 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
   try {
     if (!isSimulation) {
       if (bulkOperations.length > 0) {
-        await logToFile(
-          `normalizeInBulk/${timestamp}/bulkOperations.json`,
-          bulkOperations
-        );
+        if (debugLogs) {
+          await logToFile(
+            `normalizeInBulk/${timestamp}/bulkOperations.json`,
+            bulkOperations
+          );
+        }
 
         console.log(`⛰️ Now starting bulk write…`);
 
@@ -226,10 +263,12 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
         );
         const bulkEndAt = new Date();
 
-        await logToFile(
-          `normalizeInBulk/${timestamp}/operationResult.json`,
-          operationResult
-        );
+        if (debugLogs) {
+          await logToFile(
+            `normalizeInBulk/${timestamp}/operationResult.json`,
+            operationResult
+          );
+        }
 
         console.log(
           `⛰️ Bulk write finished in ${getDuration(
@@ -310,14 +349,18 @@ export const normalizeInBulk = async (options: NormalizeInBulkOption) => {
 
   mutationResult.totalDocumentCount = allDocuments.length;
 
-  await logToFile(
-    `normalizeInBulk/${timestamp}/allDocuments.json`,
-    allDocuments
-  );
-  await logToFile(
-    `normalizeInBulk/${timestamp}/mutationResult.json`,
-    mutationResult
-  );
+  if (debugLogs) {
+    await logToFile(
+      `normalizeInBulk/${timestamp}/allDocuments.json`,
+      allDocuments
+    );
+  }
+  if (debugLogs) {
+    await logToFile(
+      `normalizeInBulk/${timestamp}/mutationResult.json`,
+      mutationResult
+    );
+  }
 
   console.log(
     `👍 Normalized ${progress - mutationResult.discardedCount} responses ${
