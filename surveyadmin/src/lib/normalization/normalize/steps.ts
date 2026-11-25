@@ -2,7 +2,6 @@
 import countries from "./countries";
 // import { normalizeSource } from "./helpers";
 import set from "lodash/set.js";
-import { getUUID } from "~/lib/email";
 import { NormalizationParams, StepFunction } from "../types";
 import clone from "lodash/clone";
 import { emptyValues } from "../helpers/getSelectors";
@@ -171,36 +170,6 @@ export const normalizeCountryField: StepFunction = async ({
 //   }
 //   return normResp;
 // };
-
-export const setUuid: StepFunction = async ({
-  response,
-  normResp: normResp_,
-}) => {
-  const normResp = clone(normResp_);
-
-  /*
-    
-  2. Generate email hash
-
-  TODO: clarifiy, is this the email from current user (we
-  don't have it anymore), or the email from "user_info" part,
-  which will stay and should be hashed?
-
-  NOTE: eventhough we don't store the user email,
-  we can have an "email" field in the survey if user still 
-  want to send their email afterward
-  => we need to hash it as well
-  
-  */
-  if (response.emailHash) {
-    // If we have already seen this email, use the same uuid
-    // Otherwise create a new one
-    const emailHash = response.emailHash;
-    const emailUuid = await getUUID(emailHash, response.userId);
-    set(normResp, "user_info.uuid", emailUuid);
-  }
-  return normResp;
-};
 
 const localesTable = [
   {
