@@ -4,7 +4,7 @@ import {
   FullNormalizationToken,
 } from "@devographics/types";
 import { extractTokens } from "./extractTokens";
-import { getQuestionRules } from "./getQuestionRules";
+import { getCachedQuestionRules } from "./lookups";
 import { EntityRule } from "./helpers";
 import { logToFile } from "@devographics/debug";
 
@@ -30,7 +30,12 @@ export const normalize = async ({
   verbose?: boolean;
   timestamp: string;
 }) => {
-  const rules = getQuestionRules({ questionObject, entityRules, verbose });
+  const rules = getCachedQuestionRules({
+    questionObject,
+    entityRules,
+    edition,
+    verbose,
+  });
   let allTokens: FullNormalizationToken[] = [];
   for (const value of values) {
     const tokens = await extractTokens({
