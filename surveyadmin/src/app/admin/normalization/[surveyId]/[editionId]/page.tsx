@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Breadcrumbs from "~/components/normalization/Breadcrumbs";
 import NormalizeEdition from "~/components/normalization/NormalizeEdition";
+import NormalizeEditionJob from "~/components/normalization2/NormalizeEditionJob";
+import { getLatestJob } from "~/lib/normalization2/jobs";
 import {
   getEditionNormalizedResponsesCount,
   getEditionResponsesCount,
@@ -43,6 +45,8 @@ export default async function Page(props) {
     edition,
   });
 
+  const latestJob = await getLatestJob(edition.id);
+
   const { data: normalizationPercentages } = await getNormalizationPercentages(
     params
   );
@@ -63,6 +67,13 @@ export default async function Page(props) {
         normResponsesCount={normResponsesCount}
         survey={survey}
         edition={edition}
+      />
+
+      <NormalizeEditionJob
+        survey={survey}
+        edition={edition}
+        responsesCount={responsesCount}
+        initialJob={latestJob}
       />
 
       <h4>
