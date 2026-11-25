@@ -310,6 +310,7 @@ type OptionMetadata {
     id: String
     intlId: String
     label: String
+    yearAdded: Int
     lowerBound: Float
     upperBound: Float
     """

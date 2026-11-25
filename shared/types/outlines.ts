@@ -339,6 +339,7 @@ export type Option = {
     lowerBound?: number
     upperBound?: number
     group?: string
+    yearAdded?: number
 }
 
 export type OptionId = string | number

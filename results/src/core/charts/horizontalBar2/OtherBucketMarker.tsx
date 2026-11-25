@@ -1,9 +1,11 @@
 import React from 'react'
 import Tooltip from 'core/components/Tooltip'
-import { Bucket, FacetBucket } from '@devographics/types'
+import { Bucket, FacetBucket, QuestionMetadata } from '@devographics/types'
 import { HorizontalBarChartState, OtherBucketsType } from './types'
 import './OtherBucketMarker.scss'
 import { useI18n } from '@devographics/react-i18n'
+import { NewIndicator } from 'core/blocks/block/NewQuestionIndicator'
+import { usePageContext } from 'core/helpers/pageContext'
 
 const compareWithPreviousEdition = true
 
@@ -12,17 +14,19 @@ export const OtherBucketMarker = ({
     otherBucket,
     otherBucketsType,
     getWidth,
-    viewDefinition
+    viewDefinition,
+    question
 }: {
     mainBucket: Bucket | FacetBucket
     otherBucket: Bucket | FacetBucket
     otherBucketsType: OtherBucketsType
     getWidth: (v: number) => number
     viewDefinition: HorizontalBarChartState['viewDefinition']
+    question: QuestionMetadata
 }) => {
     const { getString } = useI18n()
     const { getValue, formatValue } = viewDefinition
-
+    const { currentEdition } = usePageContext()
     const mainValue = getValue(mainBucket)
     const mainWidth = getWidth(mainValue)
     const otherValue = getValue(otherBucket)
@@ -68,19 +72,20 @@ export const OtherBucketMarker = ({
         }
     }
 
-    return (
-        <>
-            <Tooltip
-                trigger={
-                    <div
-                        className={`other-bucket-marker other-bucket-marker-${
-                            deltaIsNegative ? 'negativeDelta' : 'positiveDelta'
-                        }`}
-                        style={style}
-                    >
-                        {/* <span>{otherBucket.percentageQuestion}</span> */}
+    const option = question?.options?.find(o => o.id === mainBucket.id)
+    const isNewOption = option?.yearAdded === currentEdition.year
 
-                        {indexDelta !== 0 && (
+    return (
+        <div
+            className={`other-bucket-metadata other-bucket-metadata-${
+                deltaIsNegative ? 'negativeDelta' : 'positiveDelta'
+            }`}
+            style={style}
+        >
+            <div className="other-bucket-metadata">
+                {indexDelta !== 0 && (
+                    <Tooltip
+                        trigger={
                             <span className="other-bucket-index-delta" style={style}>
                                 <span className="other-bucket-index-delta-sign">
                                     {indexDelta > 0 ? '+' : '-'}
@@ -89,25 +94,14 @@ export const OtherBucketMarker = ({
                                     {Math.abs(indexDelta)}
                                 </span>
                             </span>
-                        )}
-                    </div>
-                }
-                contents={
-                    <div>
-                        {tooltipSegments.join(', ')}
-                        {/* {deltaIsNegative ? '-' : '+'}
-                        {formatValue(absoluteDelta)} */}
-
-                        {/* [<span dangerouslySetInnerHTML={{ __html: label }} />] <strong>{v}</strong>{' '}
-                    <T
-                        k="charts.facet_detail"
-                        values={{ count, totalRespondents: totalSerieRespondents }}
-                    /> */}
-                    </div>
-                }
-                showBorder={false}
-            />{' '}
-        </>
+                        }
+                        contents={<div>{tooltipSegments.join(', ')}</div>}
+                        showBorder={false}
+                    />
+                )}
+                {isNewOption && <NewIndicator labelId="general.newly_added.predefined_option" />}
+            </div>
+        </div>
     )
 }
 

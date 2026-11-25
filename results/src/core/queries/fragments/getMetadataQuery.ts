@@ -112,6 +112,7 @@ query {
                                     average
                                     lowerBound
                                     upperBound
+                                    yearAdded
                                 }
                                 groups {
                                     id

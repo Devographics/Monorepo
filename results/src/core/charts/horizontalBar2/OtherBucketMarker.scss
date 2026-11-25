@@ -33,14 +33,22 @@
         animation: scroll-bg 20s linear infinite;
     }
 }
-.other-bucket-index-delta {
+.other-bucket-metadata {
     position: absolute;
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: var(--quarterSpacing);
     // left: calc(100% + var(--deltaWidthPercentage) * 1% + var(--halfSpacing));
     left: 100%;
     // background-color: red;
+    padding-left: var(--quarterSpacing);
     color: var(--textColor);
-    padding-left: var(--halfSpacing);
+    .question-label-new {
+        line-height: 1;
+    }
+}
+
+.other-bucket-index-delta {
     font-size: 0.8rem;
     opacity: 0.6;
     .chart-cell:hover & {

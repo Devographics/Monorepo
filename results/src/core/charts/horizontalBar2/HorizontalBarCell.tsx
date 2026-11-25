@@ -22,6 +22,7 @@ import { OTHER_ANSWERS } from '@devographics/constants'
 import classNames from 'classnames'
 import { Highlight, HighlightIds } from 'core/components/Highlight'
 import { ChevronUpIcon, ChevronDownIcon } from '@devographics/icons'
+import { NewIndicator } from 'core/blocks/block/NewQuestionIndicator'
 
 // hide labels for cells under this size
 export const MINIMUM_CELL_SIZE_TO_SHOW_LABEL = 30
@@ -78,10 +79,13 @@ export const Cell = ({
     const { ref, isWideEnough: showLabel } = useIsWideEnough()
     const { variables = {} } = block
     const { disableOtherBucket = false } = variables
+    const { currentEdition } = usePageContext()
 
     // const entities = useEntities()
     // const entity = entities.find(e => e.id === bucket.id)
     const { question, facetQuestion } = chartValues
+    const option = question?.options?.find(o => o.id === bucket.id)
+
     const { sort, view, highlightedCell, setHighlightedCell, columnMode } = chartState
     const { getValue, formatValue } = viewDefinition
     const { getString } = useI18n()
@@ -157,6 +161,8 @@ export const Cell = ({
     // respondents (because many questions allow more than one answers)
     const isStacked = columnMode === ColumnModes.STACKED
 
+    const isNewOption = option?.yearAdded === currentEdition.year
+    const isNewPredefinedOption = isNewOption && otherBucket
     return (
         <Highlight {...highlightIds}>
             <div
@@ -218,6 +224,7 @@ export const Cell = ({
                                 otherBucket={otherBucket}
                                 otherBucketsType={otherBucketsType}
                                 getWidth={getWidth}
+                                question={question}
                             />
                         </>
                     )}
