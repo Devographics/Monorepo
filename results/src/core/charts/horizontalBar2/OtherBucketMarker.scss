@@ -6,7 +6,8 @@
         background-position: -500px 0; /* Moves left by 500px over 10s */
     }
 }
-.other-bucket-marker {
+.other-bucket-marker,
+.new-option-marker {
     position: absolute;
     overflow: visible;
     width: calc(var(--deltaWidthPercentage) * 1%);
@@ -33,7 +34,8 @@
         animation: scroll-bg 20s linear infinite;
     }
 }
-.other-bucket-metadata {
+.other-bucket-metadata,
+.new-option-marker .question-label-new {
     position: absolute;
     display: flex;
     align-items: center;

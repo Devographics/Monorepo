@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { createContext, useContext, useRef, useState } from 'react'
 import styled, { css } from 'styled-components'
 
 import * as RadixTooltip from '@radix-ui/react-tooltip'
@@ -42,30 +42,87 @@ const Arrow = styled(RadixTooltip.Arrow)`
     stroke-width: 2px;
 `
 
+/*
+
+Nested tooltips: an element inside a tooltip's `trigger` can itself be a <Tooltip>.
+
+Pointer and focus events bubble from the inner trigger up to the outer one, so the
+innermost trigger "claims" each event and outer triggers skip their Radix handlers
+for claimed events (calling preventDefault() makes Radix skip its own handler).
+
+When the pointer leaves the inner trigger but is still over the outer one, the outer
+tooltip is reopened (Radix only opens a tooltip once per pointer entry).
+
+*/
+const claimedEvents = new WeakSet<Event>()
+
+const claimEvent = (event: React.SyntheticEvent) => {
+    if (claimedEvents.has(event.nativeEvent)) {
+        // a nested tooltip already handled this event
+        event.preventDefault()
+    } else {
+        claimedEvents.add(event.nativeEvent)
+    }
+}
+
+type ParentTooltipContextValue = {
+    reopenIfHovered: () => void
+}
+
+const ParentTooltipContext = createContext<ParentTooltipContextValue | null>(null)
+
 export const Tooltip = ({
     trigger,
     contents,
     asChild = true,
     clickable = false,
     showBorder = true
-}) => (
-    <RadixTooltip.Provider>
-        <RadixTooltip.Root delayDuration={100}>
-            <Trigger
-                className={`tooltip-trigger ${showBorder ? 'tooltip-trigger-withBorder' : ''}`}
-                asChild={asChild}
-                $clickable={clickable}
-            >
-                {trigger}
-            </Trigger>
-            <RadixTooltip.Portal>
-                <TooltipContent_ side="top" sideOffset={10}>
-                    {contents}
-                    {/* <Arrow /> */}
-                </TooltipContent_>
-            </RadixTooltip.Portal>
-        </RadixTooltip.Root>
-    </RadixTooltip.Provider>
-)
+}) => {
+    const [open, setOpen] = useState(false)
+    const triggerRef = useRef<HTMLButtonElement>(null)
+    const parentTooltip = useContext(ParentTooltipContext)
+
+    const contextValue = {
+        reopenIfHovered: () => {
+            if (triggerRef.current?.matches(':hover')) {
+                setOpen(true)
+            }
+        }
+    }
+
+    const handlePointerLeave = () => {
+        if (parentTooltip) {
+            parentTooltip.reopenIfHovered()
+        }
+    }
+
+    return (
+        <RadixTooltip.Provider>
+            <RadixTooltip.Root delayDuration={100} open={open} onOpenChange={setOpen}>
+                <ParentTooltipContext.Provider value={contextValue}>
+                    <Trigger
+                        ref={triggerRef}
+                        className={`tooltip-trigger ${
+                            showBorder ? 'tooltip-trigger-withBorder' : ''
+                        }`}
+                        asChild={asChild}
+                        $clickable={clickable}
+                        onPointerMove={claimEvent}
+                        onFocus={claimEvent}
+                        onPointerLeave={handlePointerLeave}
+                    >
+                        {trigger}
+                    </Trigger>
+                </ParentTooltipContext.Provider>
+                <RadixTooltip.Portal>
+                    <TooltipContent_ side="top" sideOffset={10}>
+                        {contents}
+                        {/* <Arrow /> */}
+                    </TooltipContent_>
+                </RadixTooltip.Portal>
+            </RadixTooltip.Root>
+        </RadixTooltip.Provider>
+    )
+}
 
 export default Tooltip

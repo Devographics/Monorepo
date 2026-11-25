@@ -228,6 +228,11 @@ export const Cell = ({
                             />
                         </>
                     )}
+                {!otherBucket && isNewOption && (
+                    <div className="new-option-marker">
+                        <NewIndicator />
+                    </div>
+                )}
             </div>
         </Highlight>
     )

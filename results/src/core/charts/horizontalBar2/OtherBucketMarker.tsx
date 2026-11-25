@@ -76,16 +76,16 @@ export const OtherBucketMarker = ({
     const isNewOption = option?.yearAdded === currentEdition.year
 
     return (
-        <div
-            className={`other-bucket-metadata other-bucket-metadata-${
-                deltaIsNegative ? 'negativeDelta' : 'positiveDelta'
-            }`}
-            style={style}
-        >
-            <div className="other-bucket-metadata">
-                {indexDelta !== 0 && (
-                    <Tooltip
-                        trigger={
+        <Tooltip
+            trigger={
+                <div
+                    className={`other-bucket-marker other-bucket-marker-${
+                        deltaIsNegative ? 'negativeDelta' : 'positiveDelta'
+                    }`}
+                    style={style}
+                >
+                    <div className="other-bucket-metadata">
+                        {indexDelta !== 0 && (
                             <span className="other-bucket-index-delta" style={style}>
                                 <span className="other-bucket-index-delta-sign">
                                     {indexDelta > 0 ? '+' : '-'}
@@ -94,14 +94,16 @@ export const OtherBucketMarker = ({
                                     {Math.abs(indexDelta)}
                                 </span>
                             </span>
-                        }
-                        contents={<div>{tooltipSegments.join(', ')}</div>}
-                        showBorder={false}
-                    />
-                )}
-                {isNewOption && <NewIndicator labelId="general.newly_added.predefined_option" />}
-            </div>
-        </div>
+                        )}
+                        {isNewOption && (
+                            <NewIndicator labelId="general.newly_added.predefined_option" />
+                        )}
+                    </div>
+                </div>
+            }
+            contents={<div>{tooltipSegments.join(', ')}</div>}
+            showBorder={false}
+        />
     )
 }
 
