@@ -72,7 +72,7 @@ export const formatLocalizedValue = ({
         formattedValue = new Intl.NumberFormat(localeId, {
             style: 'currency',
             currency: 'USD',
-            maximumFractionDigits: 0
+            maximumFractionDigits: 1
         }).format(value)
     } else if (unit === 'jpy') {
         // Japanese uses the currency name to get 950万円 instead of ￥950万
@@ -80,7 +80,8 @@ export const formatLocalizedValue = ({
             style: 'currency',
             currency: 'JPY',
             notation: 'compact',
-            currencyDisplay: localeId.startsWith('ja') ? 'name' : 'narrowSymbol'
+            currencyDisplay: localeId.startsWith('ja') ? 'name' : 'narrowSymbol',
+            maximumFractionDigits: 1
         }).format(value)
     } else if (unit === 'years') {
         formattedValue = new Intl.NumberFormat(localeId, {
