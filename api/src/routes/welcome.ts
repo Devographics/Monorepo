@@ -50,9 +50,18 @@ const getItem = ({
                 <span>${description}</span>
             </div>`
 
+// Express 4 doesn't catch errors in async handlers, so an uncaught
+// error here would crash the whole server
 export const welcomeHandler = async (req: Request, res: Response) => {
-    const configName = getEnvVar(EnvVar.CONFIG) || 'devographics'
-    const config = {}
+    try {
+        await renderWelcome(req, res)
+    } catch (error) {
+        console.error('welcome: error rendering page', error)
+        res.status(500).send('Error rendering welcome page')
+    }
+}
+
+const renderWelcome = async (req: Request, res: Response) => {
     const localeId = typeof req.query.locale === 'string' ? req.query.locale : 'en-US'
     const t = await getTranslator(localeId)
 
@@ -70,13 +79,16 @@ export const welcomeHandler = async (req: Request, res: Response) => {
         })
     ]
 
-    items.push(
-        getItem({
-            url: getEnvVar(EnvVar.GRAPHIQL_URL),
-            label: t('api.welcome.graphiql'),
-            description: t('api.welcome.graphiql.description')
-        })
-    )
+    const graphiqlUrl = getEnvVar(EnvVar.GRAPHIQL_URL)
+    if (graphiqlUrl) {
+        items.push(
+            getItem({
+                url: graphiqlUrl,
+                label: t('api.welcome.graphiql'),
+                description: t('api.welcome.graphiql.description')
+            })
+        )
+    }
 
     items.push(
         getItem({
