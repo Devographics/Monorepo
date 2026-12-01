@@ -8,12 +8,10 @@ import defaultTypeDefs from './graphql/typedefs/schema.graphql'
 import { RequestContext } from './types'
 import express, { Request, Response } from 'express'
 import { reinitialize } from './init'
-import path from 'path'
 import GraphQLJSON, { GraphQLJSONObject } from 'graphql-type-json'
 
 import Sentry from '@sentry/node'
 
-import { rootDir } from './rootDir'
 
 // import { cacheAvatars } from './avatars'
 
@@ -45,6 +43,7 @@ import { getEntitiesLoadMethod, loadOrGetEntities } from './load/entities'
 import { getLocaleIds, getLocalesLoadMethod } from './load/locales/locales'
 import { getLikeHandler } from './routes/like'
 import { getLikesHandler } from './routes/likes'
+import { welcomeHandler } from './routes/welcome'
 import { loadOrGetConfigs } from './load/configs'
 
 setEnvVar(EnvVar.APP_NAME, AppName.API)
@@ -241,9 +240,7 @@ const start = async () => {
 
     server.applyMiddleware({ app })
 
-    app.get('/', function (req, res) {
-        res.sendFile(path.join(rootDir + '/public/welcome.html'))
-    })
+    app.get('/', welcomeHandler)
 
     // app.get('/debug-sentry', function mainHandler(req, res) {
     //     throw new Error('My first Sentry error!')
