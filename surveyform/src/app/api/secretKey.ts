@@ -1,5 +1,6 @@
 import { NextRequest } from "next/server";
 import { HandlerError } from "~/lib/handler-error";
+import { isValidSecretKey } from "~/lib/server/isValidSecretKey";
 
 /**
  * The secret key system is necessary
@@ -24,7 +25,7 @@ export function checkSecretKey(req: NextRequest) {
     }
     // 1. Using a secret key passed within the URL
     const key = req.nextUrl.searchParams.get("key");
-    if (process.env.SECRET_KEY && key && key === process.env.SECRET_KEY) {
+    if (isValidSecretKey(key)) {
         return true
     }
     // 2. Or using a CRON_SECRET (Vercel)
