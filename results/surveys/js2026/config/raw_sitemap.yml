@@ -31,6 +31,17 @@
         disableExport: true
         wrapBlock: false
 
+- id: tshirt
+  path: /tshirt
+  showTitle: false
+  blocks:
+      - id: tshirt_intro
+        template: page_introduction
+      - id: tshirt_block
+        blockType: TshirtBlock
+        wrapBlock: false
+        disableExport: true
+
 - id: features
   path: /features
   blocks:
