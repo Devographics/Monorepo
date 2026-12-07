@@ -3,7 +3,7 @@
   id: fm-javascript-hard-parts-v3
   description: >
       Combining mental models of JavaScript's inner workings and hands-on programming challenges, this course will give you a solid understanding of callbacks and higher-order functions, closure, asynchronous JavaScript, and object-oriented JavaScript.
-  url: https://frontendmasters.com/courses/javascript-hard-parts-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/javascript-hard-parts-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/sentance/thumb@2x.webp
   teacher: Will Sentance
   company: Codesmith
@@ -13,7 +13,7 @@
   id: fm-getting-started-js
   description: >
       Learn the language that powers the web! Gain a fundamental understanding of JavaScript as you code variables, objects, arrays, and functions.
-  url: https://frontendmasters.com/courses/getting-started-javascript-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/getting-started-javascript-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/webdevsimplified/thumb@2x.webp
   teacher: Web Dev Simplified
   # company:
@@ -23,7 +23,7 @@
   id: fm-react-v8
   description: >
       Learn to build real-world apps with React 18 and React 19. Use tools like Vite, ESLint, and Prettier to scaffold a project and the latest React and TanStack features to build a complete e-commerce application.
-  url: https://frontendmasters.com/courses/complete-react-v9/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/complete-react-v9/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
   teacher: Brian Holt
   company: Neon
@@ -33,7 +33,7 @@
   id: fm-typescript-fundamentals
   description: >
       TypeScript reduces bugs and improves maintainability when writing JavaScript. Learn all the key Typescript features such as variable typing, function signatures, union and intersection types, type aliases, and generics.
-  url: https://frontendmasters.com/courses/typescript-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/typescript-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/north/thumb@2x.webp
   teacher: Mike North
   company: Stripe
@@ -43,7 +43,7 @@
   id: fm-react-performance
   description: >
       Ship high-performance React applications! Leverage React 19's performance strategies for hydration, suspense, resource loading, and server actions.
-  url: https://frontendmasters.com/courses/react-performance-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/react-performance-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -53,7 +53,7 @@
   id: fm-angular-fundamentals
   description: >
       Discover the power of Angular’s latest features straight from the Angular team at Google! Learn to use the new control flow syntax in your component templates and performance features like signals and deferrable views.
-  url: https://frontendmasters.com/courses/angular-fundamentals/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/angular-fundamentals/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/techson/thumb@2x.webp
   teacher: Mark (Techson) Thompson
   company: Google
@@ -63,7 +63,7 @@
   id: fm-nextjs-v4
   description: >
       Learn everything you need to build high-powered Next.js apps! Build a deep understanding of React Server Components and Server Actions.
-  url: https://frontendmasters.com/courses/next-js-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/next-js-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
   teacher: Scott Moss
   company: Netflix
@@ -73,7 +73,7 @@
   id: fm-react-state-management
   description: >
       Solve challenging state management problems and build applications that reliably scale with your team. Recognize anti-patterns and learn complex state optimizations with data normalization, form data, and reducers.
-  url: https://frontendmasters.com/courses/react-nextjs-state/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/react-nextjs-state/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image:
   teacher: David Khourshid
   company: Microsoft
@@ -83,7 +83,7 @@
   id: fm-api-design-node
   description: >
       Build scalable APIs for any application with Node.js and Express. Learn RESTful API design best practices as you design routes, run Postgres migrations, and secure your API with JWT-based authentication.
-  url: https://frontendmasters.com/courses/api-design-nodejs-v5/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/api-design-nodejs-v5/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
   teacher: Scott Moss
   company: Netflix
@@ -93,7 +93,7 @@
   id: fm-backend-system-design
   description: >
       Grab your favorite diagramming tool and develop the system-thinking skills to solve complex backend design challenges related to scaling, data storage, reliability, and performance.
-  url: https://frontendmasters.com/courses/backend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/backend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/young/thumb@2x.webp
   teacher: Jem Young
   company: Netflix
@@ -103,7 +103,7 @@
   id: fm-testing-fundamentals
   description: >
       Ship code with confidence! Learn the basics of testing and apply Test-Driven Development techniques to your workflow. Create automated tests for DOM elements and user interactions. Use mocks and spies to control your environment and test more complex code.
-  url: https://frontendmasters.com/courses/testing/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/testing/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -113,7 +113,7 @@
   id: fm-enterprise-ui-dev
   description: >
       Learn unit testing with Vitest, continuous integration via GitHub Actions, component and accessibility testing with Ax, mocking techniques, and code standard enforcement using ESLint and Husky & Lint-Staged.
-  url: https://frontendmasters.com/courses/enterprise-ui-dev/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/enterprise-ui-dev/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -123,7 +123,7 @@
   id: fm-vite
   description: >
       Learn Vite, the fast build tool for modern web projects that lets you get up and running quickly, with almost no configuration whatsoever! Tour Vite's capabilities include bundling, optimizing static assets, hot module reloading, and its rich plugin ecosystem.
-  url: https://frontendmasters.com/courses/vite/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/vite/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -133,7 +133,7 @@
   id: fm-web-perf
   description: >
       Speed up your websites and web apps by mastering the latest performance metrics and web optimization techniques. Improve key Core Web Vitals metrics like Largest Contentful Paint (LCP), Cumulative Layout Shift (CLS), and Interaction to Next Paint (INP).
-  url: https://frontendmasters.com/courses/web-perf-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/web-perf-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/gardner/thumb@2x.webp
   teacher: Todd Gardner
   company: Request Metrics
@@ -143,7 +143,7 @@
   id: fm-ai-setup
   description: >
       Boost your coding productivity with AI-assisted tools and agents. Use Cursor and Claude Code for precise inline edits or to delegate larger tasks to background agents.
-  url: https://frontendmasters.com/courses/pro-ai/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/pro-ai/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -153,7 +153,7 @@
   id: fm-dev-setup
   description: >
       Maximize your productivity with the best developer setup. Hand-craft an environment with bash scripts and incorporate common unix tools for managing libraries, interacting with the OS, window management, and more.
-  url: https://frontendmasters.com/courses/developer-productivity-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/developer-productivity-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/theprimeagen/thumb@2x.webp
   teacher: ThePrimeagen
   company: terminal
@@ -173,7 +173,7 @@
   id: frontend-system-design
   description: >
       Dive into front-end system design to create scalable, efficient user interfaces! Master core UI fundamentals: box model, browser rendering, DOM manipulation, state management, and performance.
-  url: https://frontendmasters.com/courses/frontend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/frontend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/ray/thumb@2x.webp
   teacher: Evgenii Ray
   company: Staff UI Engineer
@@ -183,7 +183,7 @@
   id: fm-algorithms
   description: |
       You'll learn big o time complexity, fundamental data structures like arrays, lists, trees, graphs, and maps, and searching and sorting algorithms.
-  url: https://frontendmasters.com/courses/algorithms/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/algorithms/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/theprimeagen/thumb@2x.webp
   teacher: ThePrimeagen
   company: terminal
@@ -203,7 +203,7 @@
   id: fm-getting-a-job-v3
   description: >
       Stand out from the crowd by following this career guide from Jerome, who's helped 300+ developers get jobs! Learn resume optimization techniques to highlight your most significant technical experience and achievements.
-  url: https://frontendmasters.com/courses/getting-a-job-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/getting-a-job-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/hardaway/thumb@2x.webp
   teacher: Jerome Hardaway
   company: Vets Who Code
@@ -223,7 +223,7 @@
   id: fm-award-winning-websites
   description: >
       Turn heads with high-impact landing pages
-  url: https://frontendmasters.com/courses/winning-websites/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/winning-websites/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/matias/thumb@2x.webp
   teacher: Matias Gonzales
   company: Vercel
@@ -233,7 +233,7 @@
   id: fm-vanilla-js-apps
   description: >
       See how you can build rich web apps and websites without depending on libraries or frameworks, using only the core JavaScript language. You'll learn fundamental concepts like the DOM API, finding and modifying elements in the DOM, and event handling.
-  url: https://frontendmasters.com/courses/vanilla-js-apps/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
+  url: https://master.dev/courses/vanilla-js-apps/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2025
   image: https://static.frontendmasters.com/assets/teachers/firtman/thumb@2x.webp
   teacher: Maximiliano Firtman
   company: Independent Consultant

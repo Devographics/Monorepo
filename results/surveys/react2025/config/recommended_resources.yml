@@ -15,7 +15,7 @@
   description: |
       Learn to build real-world apps with React 18 and React 19. Use tools like Vite, ESLint, and Prettier to scaffold a project and the latest React and TanStack features to build a complete e-commerce application.
   url: |
-      https://frontendmasters.com/courses/complete-react-v9/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/complete-react-v9/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
   teacher: Brian Holt
   company: Databricks
@@ -24,7 +24,7 @@
   id: fm-js-patterns
   description: |
       You’ll get an overview of more traditional design patterns with JavaScript, such as the Singleton and Proxy patterns. Then see React patterns such as the Hooks and Higher Order Component patterns.
-  url: https://frontendmasters.com/courses/tour-js-patterns/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
+  url: https://master.dev/courses/tour-js-patterns/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
   image: https://static.frontendmasters.com/assets/teachers/hallie/thumb@2x.webp
   teacher: Lydia Hallie
 
@@ -34,7 +34,7 @@
   description: |
       Get hands-on with the latest React 19+ features: Server Components, Suspense, and Transitions to build high-performance apps using modern patterns.
   url: |
-      https://frontendmasters.com/courses/intermediate-react-v6/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/intermediate-react-v6/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
   teacher: Brian Holt
   company: Databricks
@@ -45,7 +45,7 @@
   description: |
       Learn everything you need to build high-powered Next.js apps! Build a deep understanding of React Server Components and Server Actions.
   url: |
-      https://frontendmasters.com/courses/next-js-v4/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/next-js-v4/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
   teacher: Scott Moss
   company: Netflix
@@ -56,7 +56,7 @@
   description: |
       Ship enterprise-ready Next.js apps! Scaffold a Next.js Wiki application from the ground up with a Drizzle-based data layer, protected routes, and a robust design system leveraging shadcn and Tailwind.
   url: |
-      https://frontendmasters.com/courses/fullstack-app-next-v4/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/fullstack-app-next-v4/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
   teacher: Brian Holt
   company: Databricks
@@ -66,7 +66,7 @@
   id: fm-intermediate-next-js
   description: >
       Level up your Next.js skills to build production-ready applications. Dive into advanced concepts like server actions, route slots, and data fetching strategies.
-  url: https://frontendmasters.com/courses/intermediate-next-js/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+  url: https://master.dev/courses/intermediate-next-js/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
   teacher: Scott Moss
   company: Netflix
@@ -77,7 +77,7 @@
   description: |
       Write higher-quality code with React and TypeScript. Add critical type safety to hooks and component design systems. Learn patterns for complex state management with reducers and discriminated unions.
   url: |
-      https://frontendmasters.com/courses/react-typescript-v3/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/react-typescript-v3/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -88,7 +88,7 @@
   description: |
       Learn unit testing with Vitest, continuous integration via GitHub Actions, component and accessibility testing with Axe, mocking techniques, and code standard enforcement using ESLint and Husky & Lint-Staged.
   url: |
-      https://frontendmasters.com/courses/enterprise-ui-dev/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/enterprise-ui-dev/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -97,7 +97,7 @@
   id: fm-design-systems-v2
   description: >
       Create reusable UI components with composable styles and variants using Tailwind CSS. Use MDX for documentation, set up interaction testing, and add data fetching to create a robust dev environment for your component library.
-  url: https://frontendmasters.com/courses/design-systems-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+  url: https://master.dev/courses/design-systems-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -108,7 +108,7 @@
   description: |
       Solve challenging state management problems and build applications that reliably scale with your team. Recognize anti-patterns and learn complex state optimizations with data normalization, form data, and reducers.
   url: |
-      https://frontendmasters.com/courses/react-nextjs-state/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/react-nextjs-state/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/khourshid/thumb@2x.webp
   teacher: David Khourshid
   company: Microsoft
@@ -117,7 +117,7 @@
   id: fm-xstate-react
   description: >
       XState helps you manage both local and global component states in React. In this course, we'll be learning to model state before we code using state machines and statecharts and then use those in our app to orchestrate complex app logic.
-  url: https://frontendmasters.com/courses/xstate-react/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
+  url: https://master.dev/courses/xstate-react/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
   image: https://static.frontendmasters.com/assets/teachers/khourshid/thumb@2x.webp
   teacher: David Khourshid
   company: Microsoft
@@ -128,7 +128,7 @@
   description: |
       Ship high-performance React applications! Leverage React 19's performance strategies for hydration, suspense, resource loading, and server actions. Reinforce time-tested best practices for memoization, virtualization, and code splitting.
   url: |
-      https://frontendmasters.com/courses/react-performance-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/react-performance-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -138,7 +138,7 @@
   id: fm-client-graphql-react-v2
   description: >
       Use type-safe GraphQL APIs in your React applications. Learn the GraphQL Query Language and write queries and mutations while building a data layer with the Urql GraphQL client.
-  url: https://frontendmasters.com/courses/client-graphql-react-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
+  url: https://master.dev/courses/client-graphql-react-v2/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
   image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
   teacher: Scott Moss
   company: Netflix
@@ -147,7 +147,7 @@
   id: fm-react-native-v3
   description: >
       Leverage your JavaScript and React skills for mobile iOS and Android platforms using React Native.
-  url: https://frontendmasters.com/courses/react-native-v3/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
+  url: https://master.dev/courses/react-native-v3/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
   image: https://static.frontendmasters.com/assets/teachers/kraman/thumb@2x.webp
   teacher: Kadi Kraman
   company: Expo
@@ -157,7 +157,7 @@
   id: fm-redux-fundamentals
   description: >
       In this course, you’ll start by learning pure Redux fundamentals from scratch and move onto learning to hook Redux into a React application.
-  url: https://frontendmasters.com/courses/redux-fundamentals/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
+  url: https://master.dev/courses/redux-fundamentals/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2024
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
   company: Temporal
@@ -168,7 +168,7 @@
   description: |
       Solve the most common accessibility issues in React apps using testing tools, semantic HTML, and ARIA attributes to make interactive elements accessible.
   url: |
-      https://frontendmasters.com/courses/react-accessibility/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/react-accessibility/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/sutton/thumb@2x.webp
   teacher: Marcy Sutton Todd
   company: Principle Studios
@@ -179,7 +179,7 @@
   description: |
       Develop an under-the-hood knowledge of UI dev by learning techniques such as data binding, UI composition, templating, virtual DOM and its reconciliation, and hooks, all from scratch!
   url: |
-      https://frontendmasters.com/courses/hard-parts-ui-dev/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
+      https://master.dev/courses/hard-parts-ui-dev/?utm_source=stateofreact&utm_medium=website&utm_campaign=stateofreact2025
   image: https://static.frontendmasters.com/assets/teachers/sentance/thumb@2x.webp
   teacher: Will Sentance
   company: Codesmith
