@@ -52,8 +52,8 @@
         showInNav: false
 
       - id: favorite_new_features
-        # template: multiple_options2_freeform
-        template: nested_pain_points
+        template: multiple_options2_freeform
+        # template: nested_pain_points_features
         titleKey: usage.favorite_new_features
         questionKey: usage.favorite_new_features.question
         showAverage: true
