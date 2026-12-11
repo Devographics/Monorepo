@@ -1180,6 +1180,8 @@
 
       - id: ai_risks
         template: multiple_options2_combined
+        variables:
+            extraClasses: [showSentiment]
 
       - id: ai_management_pressure
         template: single_option2
@@ -1219,6 +1221,8 @@
 
       - id: ai_outlook
         template: multiple_options2_freeform
+        variables:
+            extraClasses: [showSentiment]
         queryOptions:
             addBucketsEntities: true
             addGroupedBuckets: false
@@ -1576,6 +1580,8 @@
 
       - id: tech_industry_emotion
         template: multiple_options2_combined
+        variables:
+            extraClasses: [showSentiment]
         variants:
             - id: tech_industry_emotion_vs_ai_sentiment
               template: multiple_options2_combined

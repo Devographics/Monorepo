@@ -1,4 +1,4 @@
-- id: overview
+- id: introduction
   path: /
   showTitle: false
   blocks:
@@ -122,10 +122,10 @@
                     # monorepo_tools
                 ]
 
-      - id: shaundai_person
-        template: picks
-        variables:
-            url: https://www.bytesofbree.com/
+      # - id: shaundai_person
+      #   template: picks
+      #   variables:
+      #       url: https://www.bytesofbree.com/
 
       - id: tier_list
         template: tier_list
@@ -157,11 +157,11 @@
         blocks:
             - template: page_introduction
 
-            - id: highlight_front_end_frameworks
-              template: highlight
-              variables:
-                  type: library
-                  itemId: solid
+            # - id: highlight_front_end_frameworks
+            #   template: highlight
+            #   variables:
+            #       type: library
+            #       itemId: solid
 
             - id: front_end_frameworks_ratios
               template: multi_items_ratios
@@ -169,11 +169,12 @@
 
             - id: front_end_frameworks_others
               template: section_prenormalized_tools
+              parameters: { cutoff: 5 }
 
-            - id: sam_selikoff
-              template: picks
-              variables:
-                  url: https://rscexplorer.dev/
+            # - id: sam_selikoff
+            #   template: picks
+            #   variables:
+            #       url: https://rscexplorer.dev/
 
             - template: cardinalities
 
@@ -200,11 +201,11 @@
         blocks:
             - template: page_introduction
 
-            - id: highlight_meta_frameworks
-              template: highlight
-              variables:
-                  type: library
-                  itemId: astro
+            # - id: highlight_meta_frameworks
+            #   template: highlight
+            #   variables:
+            #       type: library
+            #       itemId: astro
 
             - id: meta_frameworks_ratios
               template: multi_items_ratios
@@ -212,11 +213,12 @@
 
             - id: meta_frameworks_others
               template: section_prenormalized_tools
+              parameters: { cutoff: 5 }
 
-            - id: declan_chidlow
-              template: picks
-              variables:
-                  url: https://weborigami.org/
+            # - id: declan_chidlow
+            #   template: picks
+            #   variables:
+            #       url: https://weborigami.org/
 
             - template: cardinalities
 
@@ -240,11 +242,11 @@
         blocks:
             - template: page_introduction
 
-            - id: highlight_back_end_frameworks
-              template: highlight
-              variables:
-                  type: library
-                  itemId: elysia
+            # - id: highlight_back_end_frameworks
+            #   template: highlight
+            #   variables:
+            #       type: library
+            #       itemId: elysia
 
             - id: back_end_frameworks_ratios
               template: multi_items_ratios
@@ -252,11 +254,12 @@
 
             - id: back_end_frameworks_others
               template: section_prenormalized_tools
+              parameters: { cutoff: 5 }
 
-            - id: jenn_schiffer
-              template: picks
-              variables:
-                  url: https://atproto.com/
+            # - id: jenn_schiffer
+            #   template: picks
+            #   variables:
+            #       url: https://atproto.com/
 
             - template: cardinalities
 
@@ -280,11 +283,11 @@
         blocks:
             - template: page_introduction
 
-            - id: highlight_testing
-              template: highlight
-              variables:
-                  type: library
-                  itemId: bun_test
+            # - id: highlight_testing
+            #   template: highlight
+            #   variables:
+            #       type: library
+            #       itemId: bun_test
 
             - id: testing_ratios
               template: multi_items_ratios
@@ -292,11 +295,12 @@
 
             - id: testing_others
               template: section_prenormalized_tools
+              parameters: { cutoff: 5 }
 
-            - id: michael_rambeau
-              template: picks
-              variables:
-                  url: https://sst.dev/
+            # - id: michael_rambeau
+            #   template: picks
+            #   variables:
+            #       url: https://sst.dev/
 
             - template: cardinalities
 
@@ -354,11 +358,11 @@
         blocks:
             - template: page_introduction
 
-            - id: highlight_build_tools
-              template: highlight
-              variables:
-                  type: library
-                  itemId: rolldown
+            # - id: highlight_build_tools
+            #   template: highlight
+            #   variables:
+            #       type: library
+            #       itemId: rolldown
 
             - id: build_tools_ratios
               template: multi_items_ratios
@@ -366,11 +370,12 @@
 
             - id: build_tools_others
               template: section_prenormalized_tools
+              parameters: { cutoff: 5 }
 
-            - id: sacha_greif
-              template: picks
-              variables:
-                  url: https://www.kitlangton.com/
+            # - id: sacha_greif
+            #   template: picks
+            #   variables:
+            #       url: https://www.kitlangton.com/
 
             - template: cardinalities
 
@@ -398,10 +403,10 @@
       - id: libraries
         template: multiple_options2_combined
 
-      - id: adam_argyle
-        template: picks
-        variables:
-            url: https://observablehq.com/framework/
+      # - id: adam_argyle
+      #   template: picks
+      #   variables:
+      #       url: https://observablehq.com/framework/
 
       - id: graphics_animation
         template: multiple_options2_combined
@@ -458,16 +463,23 @@
       - id: ai_impact_on_js_ecosystem
         template: single_option2
 
-      - id: aurora_scharff
-        template: picks
-        variables:
-            url: https://www.youtube.com/watch?v=f--3aG0XfCw
+      # - id: aurora_scharff
+      #   template: picks
+      #   variables:
+      #       url: https://www.youtube.com/watch?v=f--3aG0XfCw
 
       - id: ai_mental_state_spectrum
         template: single_option2
 
       - id: ai_outlook
         template: multiple_options2_freeform
+        variables:
+            extraClasses: [showSentiment]
+        queryOptions:
+            addBucketsEntities: true
+            addGroupedBuckets: false
+            addNestedBuckets: true
+        hideOtherAnswersBucket: true
 
       - id: ai_usage_resources
         items: [fm-prompt-engineering, frontend-system-design]
