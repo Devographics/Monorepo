@@ -143,7 +143,8 @@ export const CorrelationItemComponent = ({
                         values={{
                             strengthLevelLabel,
                             directionLabel,
-                            questionLabel: questionLabel || questionName,
+                            questionLabel:
+                                questionLabel || questionName || questionLabelObject?.key,
                             optionLabel
                         }}
                         md={true}

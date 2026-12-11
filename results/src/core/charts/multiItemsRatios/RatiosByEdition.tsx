@@ -70,15 +70,26 @@ export const RatiosByEdition = (props: RatiosByEditionProps) => {
                     i18nNamespace,
                     html: true
                 })
-                const delta = ((points?.at(-1)?.value || 0) - (points?.at(-2)?.value || 0)) * 100
-                const deltaFormatted = formatPercentage({
-                    value: delta,
-                    localeId
-                })
+
                 let label = labelObject?.label
-                if (subset === 'largest_increase' || subset === 'largest_decrease') {
-                    const prefix = subset === 'largest_increase' ? '+' : ''
-                    label = `<span class="label-withValue"><span class="label-label">${labelObject?.label}</span> <span class="label-value">${prefix}${deltaFormatted}</span></span>`
+                if (block.id === 'tools_ratios_over_time') {
+                    if (subset === 'largest_increase' || subset === 'largest_decrease') {
+                        const delta =
+                            ((points?.at(-1)?.value || 0) - (points?.at(-2)?.value || 0)) * 100
+                        const deltaFormatted = formatPercentage({
+                            value: delta,
+                            localeId
+                        })
+                        const prefix = subset === 'largest_increase' && delta > 0 ? '+' : ''
+                        label = `<span class="label-withValue"><span class="label-label">${labelObject?.label}</span> <span class="label-value">${prefix}${deltaFormatted}</span></span>`
+                    } else {
+                        const value = (points?.at(-1)?.value || 0) * 100
+                        const valueFormatted = formatPercentage({
+                            value,
+                            localeId
+                        })
+                        label = `<span class="label-withValue"><span class="label-label">${labelObject?.label}</span> <span class="label-value">${valueFormatted}</span></span>`
+                    }
                 }
                 return { ...lineItem, label }
             }),

@@ -133,9 +133,11 @@ const TabsWrapperContents = ({
     const question = getAllQuestions(pageContext.currentEdition).find(
         q => q.id === (firstBlockVariant.fieldId ?? firstBlockVariant.id)
     )
+    const extraClasses = firstBlockVariant?.variables?.extraClasses?.join(' ') || ''
+    const className = `tabs-wrapper tabs-wrapper-${block.id} ${extraClasses}`
 
     return (
-        <Wrapper className={`tabs-wrapper tabs-wrapper-${block.id}`} withMargin={withMargin}>
+        <Wrapper className={className} withMargin={withMargin}>
             <BlockHeaderTop_ className="block-header-top">
                 <BlockTitle block={firstBlockVariant} question={question} />
                 {/* <BlockDescriptionContents block={firstBlockVariant} /> */}
