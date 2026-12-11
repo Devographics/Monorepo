@@ -454,6 +454,7 @@ type ResponseEditionData {
     Ratios are only available for features/tools
     """
     ratios: RatiosData
+    ratiosDetailed: [RatioDetailed]
 }
 
 type ResponseEditionMetadata {
@@ -506,6 +507,13 @@ type RatiosData {
 
     # difference between not-used positive and used positive
     appreciation: Float
+}
+
+type RatioDetailed {
+    id: String
+    value: Float
+    total: Float
+    ratio: Float
 }
 
 type NormalizationToken {

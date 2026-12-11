@@ -124,6 +124,7 @@ export interface ResponseEditionData {
     percentiles?: PercentileData
     median?: number
     ratios?: RatiosData
+    ratiosDetailed?: RatiosDataDetailed
 }
 
 export interface SortSpecifier {
@@ -151,6 +152,15 @@ export enum RatiosEnum {
 export type RatiosData = {
     [key in RatiosEnum]: number
 }
+
+export type RatioDetailed = {
+    id: string
+    value: number
+    total: number
+    ratio: number
+}
+
+export type RatiosDataDetailed = Array<RatioDetailed>
 
 export interface OptionData extends Option {
     entity: Entity

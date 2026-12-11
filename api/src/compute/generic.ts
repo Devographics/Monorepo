@@ -66,6 +66,7 @@ import { computeKey } from '../helpers/caching'
 import isEmpty from 'lodash/isEmpty.js'
 import { logToFile } from '@devographics/debug'
 import { SENTIMENT_FACET } from '@devographics/constants'
+import { addRatiosDetailed } from './stages/add_ratios_detailed'
 
 const DEFAULT_LIMIT = 50
 const DEFAULT_CUTOFF = 10
@@ -595,6 +596,7 @@ export async function genericComputeFunction(
             if (facet === SENTIMENT_FACET) {
                 // only enable ratios when we're using sentiment facet
                 await runStage(addRatios, [results, axis1, axis2])
+                await runStage(addRatiosDetailed, [results, axis1, axis2])
             }
         }
 
