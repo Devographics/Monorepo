@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isValidSecretKey } from "~/lib/server/isValidSecretKey";
 import {
   refreshSurveysCache,
   refreshLocalesCache,
@@ -23,7 +24,7 @@ export const maxDuration = 300;
  */
 export async function GET(req: NextRequest) {
   const key = req.nextUrl.searchParams.get("key");
-  if (key !== process.env.SECRET_KEY) {
+  if (!isValidSecretKey(key)) {
     throw new HandlerError({ id: "key-error", message: "Invalid key" });
   } else {
     // @see WatchedItems type in API
