@@ -1,85 +1,212 @@
 - name: Frontend Masters
   id: fm-homepage
   description: Advance Your Skills with In-Depth, Modern Front-End Engineering Courses
-  url: https://frontendmasters.com/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
+  url: https://master.dev/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
   image: https://static.frontendmasters.com/assets/brand/logos/m-black.jpg
 
-- name: Web Performance Fundamentals, v2
-  id: fm-web-perf-v2
-  description: Speed up your websites and web apps by mastering the latest performance metrics and web optimization techniques.
-  image: https://static.frontendmasters.com/assets/teachers/gardner/thumb@2x.webp
-  teacher: Todd Gardner
-  company: Request Metrics
-  url: https://master.dev/courses/web-perf-v2/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
+- name: "JavaScript: The Hard Parts, v3"
+  id: fm-javascript-hard-parts-v3
+  description: >
+      Build a rock-solid understanding of JavaScript paradigms that challenge even seasoned developers like closure, async code execution, prototypal inheritance, and OOP. Follow the thread of execution through the call stack, callback queue, and microtask queue while understanding memory allocation, class syntax, and type coercion metaprogramming techniques.
+  url: https://master.dev/courses/javascript-hard-parts-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/sentance/thumb@2x.webp
+  teacher: Will Sentance
+  company: Codesmith
 
-- name: SVG Essentials & Animation, v2
-  id: fm-svg
-  description: |
-      In this course, you'll learn to create immersive graphics and make them alive with animations!
-  url: https://master.dev/courses/svg-essentials-animation/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
-  image: https://static.frontendmasters.com/assets/teachers/drasner/thumb@2x.webp
-  teacher: Sarah Drasner
-  company: Google
+- name: "Professional JS: Features You Need to Know"
+  id: fm-pro-js-features
+  description: >
+      Upgrade your JavaScript knowledge with post-ES6 features. Learn modern syntax, async programming, and advanced JavaScript features.
+  url: https://master.dev/courses/pro-js-features/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/firtman/thumb@2x.webp
+  teacher: Maximiliano Firtman
+  company: Software Engineer & Educator
 
-- name: Web Security, v2
-  id: fm-web-security-v2
-  description: |
-      Take control of your application's security! Learn how to protect against common vulnerabilities every developer should know.
-  url: https://master.dev/courses/web-security-v2/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
+- name: TypeScript in the Age of AI
+  id: fm-typescript-ai
+  description: >
+      Become the TypeScript expert on your team! Learn advanced techniques like generics, conditional types, and discriminated unions, while gaining the skills to spot subtle mistakes and get the exact types you want from AI generated code.
+  url: https://master.dev/courses/typescript-ai/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/rackis/thumb@2x.webp
+  teacher: Adam Rackis
+  company: Spotify
+
+- name: "Frontend Architecture: Monoliths to Microfrontends"
+  id: fm-frontend-architecture
+  description: >
+      Become your team's expert in software Architecture! Apply practical architectural patterns to a real-world project, scaling it from a single monolith all the way to a complex microfrontend.
+  url: https://master.dev/courses/frontend-architecture/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/ferreira/thumb@2x.webp
+  teacher: Maxi Ferreira
+  company: Staff Software Engineer
+
+- name: Complete Intro to React, v9
+  id: fm-complete-react-v9
+  description: >
+      Learn to build real-world apps with React 18 and React 19. Use tools like Vite, ESLint, and Prettier to scaffold a project and the latest React and TanStack features to build a complete e-commerce application.
+  url: https://master.dev/courses/complete-react-v9/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
+  teacher: Brian Holt
+  company: Microsoft
+
+- name: Svelte & SvelteKit, v2
+  id: fm-sveltekit-v2
+  description: >
+      Learn Svelte and SvelteKit and build resilient, accessible, high-performance web apps. Ship delightful user experiences with reactive UIs, auth, and server rendering, all with less code.
+  url: https://master.dev/courses/sveltekit-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/harris/thumb@2x.webp
+  teacher: Rich Harris
+  company: Vercel
+
+- name: Build a Fullstack Next.js App, v4
+  id: fm-fullstack-app-next-v4
+  description: >
+      Ship enterprise-ready Next.js apps! Build a wiki application from the ground up with Drizzle, user authentication, serverless file storage, and transactional emails. Configure a GitHub Actions-based CI/CD pipeline and deploy an application that scales to Vercel!
+  url: https://master.dev/courses/fullstack-app-next-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
+  teacher: Brian Holt
+  company: Microsoft
+
+- name: TanStack Start & TanStack Query
+  id: fm-tanstack
+  description: >
+      Leverage the full TanStack ecosystem to master everything from server-side rendering and type-safe routing, caching strategies, and React Server Components. Learn TanStack Router, Start, & Query and confidently ship high-performance, full-stack React apps.
+  url: https://master.dev/courses/tanstack/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/rackis/thumb@2x.webp
+  teacher: Adam Rackis
+  company: Spotify
+
+- name: API Design in Node.js, v5
+  id: fm-api-design-nodejs-v5
+  description: >
+      Build scalable APIs with Node.js and Express. Learn RESTful API design best practices, secure your API with JWT-based authentication, and keep your API running with runtime schema validation and integration testing strategies. Create a production deployment and ship your next API today!
+  url: https://master.dev/courses/api-design-nodejs-v5/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
+  teacher: Scott Moss
+  company: Netflix
+
+- name: Backend System Design
+  id: fm-backend-system-design
+  description: >
+      Everything is a System! Grab your favorite diagramming tool and develop the system-thinking skills to solve complex distributed system design challenges related to scaling, data storage, reliability, and performance.
+  url: https://master.dev/courses/backend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/young/thumb@2x.webp
+  teacher: Jem Young
+  company: Netflix
+
+- name: "Playwright: Automated Testing & AI Workflows"
+  id: fm-playwright
+  description: >
+      Catch broken UIs before they ship with Playwright! Build rock-solid verification loops that provide feedback to agentic coding tools and give you the confidence that your code is production-ready.
+  url: https://master.dev/courses/playwright/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
   image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
   teacher: Steve Kinney
-  company: Temporal
+  company: 3Play Media
 
-- name: A Tour of Web Capabilities
-  id: fm-web-capabilities
-  description: |
-      Explore APIs you may not realize exist on the web! Get an overview of new Web APIs and their maturities, such as speech recognition, Permissions Policy and security, sensors, geolocation, and more.
-  url: https://master.dev/courses/device-web-apis/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
-  image: https://static.frontendmasters.com/assets/teachers/firtman/thumb@2x.webp
-  teacher: Maximiliano Firtman
-  company: Software Engineer & Educator
+- name: Testing Fundamentals
+  id: fm-testing
+  description: >
+      Learn the basics of testing and apply Test-Driven Development techniques to your workflow. Gain practical experience writing unit and integration tests while exploring common testing tools.
+  url: https://master.dev/courses/testing/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
+  teacher: Steve Kinney
+  company: 3Play Media
 
-- name: Website Accessibility, v3
-  id: fm-website-a11y-v3
-  description: |
-      Build content for everyone and become your company's accessibility expert! Learn the importance of semantic HTML and alt text for ensuring screen readers can navigate your site.
-  url: https://master.dev/courses/accessibility-v3/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
-  teacher: Jon Kuperman
-  company: Bloomberg
-  image: https://static.frontendmasters.com/assets/teachers/kuperman/thumb@2x.webp
+- name: Vite
+  id: fm-vite
+  description: >
+      Master Vite, the modern build tool for faster and leaner web development. Learn to integrate with React, optimize assets, and extend with plugins. See what it's like to actually enjoy using your build tools!
+  url: https://master.dev/courses/vite/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
+  teacher: Steve Kinney
+  company: 3Play Media
 
-- name: CSS-only Form Validation Hints
-  id: fm-css-form-validation-hints
-  description: |
-      A look at how we can use CSS to add contextual hints to users as they fill out a form, including creating an SVG by hand and animating it based on whether a field is valid or invalid.
-  url: https://frontendmasters.com/tutorials/kevin-powell/styling-contextual-hints/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
-  teacher: Kevin Powell
-  image: https://static.frontendmasters.com/assets/teachers/powell/thumb@2x.webp
+- name: "TypeScript Monorepos: Architect Maintainable Codebases"
+  id: fm-monorepos-v2
+  description: >
+      Make even the largest monorepos feel fast and light. Centralize ESLint, tsconfig, and testing configs for consistency, and get hands-on with Nx, Lerna, and modern TypeScript tooling.
+  url: https://master.dev/courses/monorepos-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/north/thumb@2x.webp
+  teacher: Mike North
+  company: Stripe
 
-- name: The DOM
-  id: fm-the-dom
-  description: |
-      Brian discusses the DOM (document object model) as where JavaScript, HTML, and CSS interact. The DOM represents the page so that programs can change the document structure, style, and content.
-  url: https://master.dev/courses/web-development-v3/the-dom/?utm_source=stateofhtml&utm_medium=website&utm_campaign=stateofhtml2025
-  teacher: Brian Holt
-  company: Databricks
-  image: https://static.frontendmasters.com/assets/teachers/holt/thumb@2x.webp
+- name: Introduction to Node.js, v3
+  id: fm-node-js-v3
+  description: >
+      Learn the foundations of Node.js and server-side JavaScript to build custom CLIs, manipulate files, create servers, and more. Take your JavaScript skills to the next level and become a full-stack engineer!
+  url: https://master.dev/courses/node-js-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/moss/thumb@2x.webp
+  teacher: Scott Moss
+  company: Netflix
 
-- name: Web Components
-  id: fm-web-components
-  description: |
-      Learn where to find excellent Web Components to build web apps. You’ll also learn how to create your own custom components using JavaScript and libraries like Lit that will help you make them faster!
-  url: https://master.dev/courses/web-components/?utm_source=stateofhtml&utm_medium=website&utm_campaign=html2023
-  image: https://static.frontendmasters.com/assets/teachers/rupert/thumb@2x.webp
-  teacher: Dave Rupert
-  company: Paravel
+- name: Deploying Web Applications on AWS, v3
+  id: fm-aws-v3
+  description: >
+      Confidently navigate the AWS console and ship real apps. Scaffold lightning fast infrastructure with S3 static hosting and CloudFront global CDN caching.
+  url: https://master.dev/courses/aws-v3/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/kinney/thumb@2x.webp
+  teacher: Steve Kinney
+  company: 3Play Media
 
-- name: |
-      Vanilla JS: You Might Not Need a Framework
-  id: fm-vanilla-js
-  description: |
-      See how you can build rich web apps and websites without depending on libraries or frameworks, using only the core JavaScript language.
-  url: https://master.dev/courses/vanilla-js-apps/?utm_source=stateofhtml&utm_medium=website&utm_campaign=html2023
-  image: https://static.frontendmasters.com/assets/teachers/firtman/thumb@2x.webp
-  teacher: Maximiliano Firtman
-  company: Software Engineer & Educator
+- name: Claude Code
+  id: fm-claude-code
+  description: >
+      Learn Claude Code for free! Customize Claude Code for your codebase. Build reusable skills tailored to your processes and wire up hooks so Claude behaves consistently across the whole team. Generate and ship higher-quality code!
+  url: https://master.dev/courses/claude-code/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/hallie/thumb@2x.webp
+  teacher: Lydia Hallie
+  company: Anthropic
+
+- name: Practical AI Agent Workflows
+  id: fm-ai-agent-workflows
+  description: >
+      Learn to build and evaluate single and multi-agent systems. Balance tradeoffs and design systems that manage context, improve reliability, and control cost.
+  url: https://master.dev/courses/ai-agent-workflows/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/goldfarb/thumb@2x.webp
+  teacher: Sabrina Goldfarb
+  company: GitHub
+
+- name: The Last Algorithms Course You'll Need
+  id: fm-algorithms
+  description: >
+      The last algorithms course you’ll need to pass tough interview questions that use arrays, lists, trees, graphs, maps, and searching and sorting algorithms.
+  url: https://master.dev/courses/algorithms/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/theprimeagen/thumb@2x.webp
+  teacher: ThePrimeagen
+  company: terminal
+
+- name: Front-End System Design
+  id: fm-frontend-system-design
+  description: >
+      Learn best practices for building scalable, high-performance web applications. Deep dive into front-end engineering: DOM APIs, virtualization, state management, and performance.
+  url: https://master.dev/courses/frontend-system-design/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/ray/thumb@2x.webp
+  teacher: Evgenii Ray
+  company: Staff UI Engineer
+
+- name: Job Hunting in the Age of AI
+  id: fm-getting-a-job-v4
+  description: >
+      Run a smarter job search using real market data and AI-assisted prep. Strengthen your resume, LinkedIn, and portfolio, and build a system for landing your next role and growing your career.
+  url: https://master.dev/courses/getting-a-job-v4/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/hardaway/thumb@2x.webp
+  teacher: Jerome Hardaway
+  company: Vets Who Code
+
+- name: Senior Level Frontend Interview Prep
+  id: fm-interviewing-frontend-v2
+  description: >
+      Prepare for the rigorous frontend interviews Big Tech is known for. Work through complex JavaScript, TypeScript, and UI Component challenges while learning strategies that help junior, senior, and staff-level engineers land that dream job!
+  url: https://master.dev/courses/interviewing-frontend-v2/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/ray/thumb@2x.webp
+  teacher: Evgenii Ray
+  company: Staff UI Engineer
+
+- name: Award-Winning Marketing Websites
+  id: fm-winning-websites
+  description: >
+      Turn heads with high-impact landing pages. Use GSAP to immerse your users in timeline and scroll-based animations. Build 3D image sequences in Blender and create the best experience for everyone by optimizing performance and prioritizing accessibility.
+  url: https://master.dev/courses/winning-websites/?utm_source=stateofjs&utm_medium=website&utm_campaign=stateofjs2026
+  image: https://static.frontendmasters.com/assets/teachers/matias/thumb@2x.webp
+  teacher: Matias Gonzalez
+  company: Vercel

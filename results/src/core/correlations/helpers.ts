@@ -220,7 +220,12 @@ export const getTrendDirectionKey = ({
     let directionKey
     const shape2Directions = { positive: 'higher', negative: 'lower' }
     const shape2DirectionKey = shape2Directions[direction]
-    const customDirectionLabelKey = `${question?.section?.id}.${question.id}.${shape2DirectionKey}`
+    let customDirectionLabelKey = `${question?.section?.id}.${question.id}.${shape2DirectionKey}`
+
+    // special case for experience questions
+    if (['toolv3', 'featurev3'].includes(question.template)) {
+        customDirectionLabelKey = `experience.direction.${shape2DirectionKey}`
+    }
 
     const customDirectionLabel = getString(customDirectionLabelKey)?.t
 

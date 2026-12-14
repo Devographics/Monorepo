@@ -80,7 +80,7 @@
             limit: 10
 
       - id: features_resources
-        items: [fm-javascript-hard-parts-v3, fm-getting-started-js]
+        items: [fm-javascript-hard-parts-v3, fm-pro-js-features]
         template: recommended_resources
 
 - id: libraries
@@ -148,7 +148,7 @@
       #   template: tools_cardinality_by_user_js
 
       - id: libraries_resources
-        items: [fm-react-v8, fm-typescript-fundamentals]
+        items: [fm-typescript-ai, fm-frontend-architecture]
         template: recommended_resources
 
   children:
@@ -193,7 +193,7 @@
               i18nNamespace: tools
 
             - id: front_end_frameworks_resources
-              items: [fm-react-performance, fm-angular-fundamentals]
+              items: [fm-complete-react-v9, fm-sveltekit-v2]
               template: recommended_resources
 
       - id: meta_frameworks
@@ -234,7 +234,7 @@
               i18nNamespace: tools
 
             - id: meta_frameworks_resources
-              items: [fm-nextjs-v4, fm-react-state-management]
+              items: [fm-fullstack-app-next-v4, fm-tanstack]
               template: recommended_resources
 
       - id: back_end_frameworks
@@ -275,7 +275,7 @@
               i18nNamespace: tools
 
             - id: back_end_frameworks_resources
-              items: [fm-api-design-node, fm-backend-system-design]
+              items: [fm-api-design-nodejs-v5, fm-backend-system-design]
               template: recommended_resources
 
       - id: testing
@@ -316,7 +316,7 @@
               i18nNamespace: tools
 
             - id: testing_resources
-              items: [fm-testing-fundamentals, fm-enterprise-ui-dev]
+              items: [fm-playwright, fm-testing]
               template: recommended_resources
 
       # - id: mobile_desktop
@@ -391,7 +391,7 @@
               i18nNamespace: tools
 
             - id: build_tools_resources
-              items: [fm-vite, fm-web-perf]
+              items: [fm-vite, fm-monorepos-v2]
               template: recommended_resources
 
 - id: other_tools
@@ -443,7 +443,7 @@
       #       url: https://www.rspack.dev/
 
       - id: tools_others_resources
-        items: [fm-ai-setup, fm-dev-setup]
+        items: [fm-node-js-v3, fm-aws-v3]
         template: recommended_resources
 
 - id: ai_usage
@@ -482,7 +482,7 @@
         hideOtherAnswersBucket: true
 
       - id: ai_usage_resources
-        items: [fm-prompt-engineering, frontend-system-design]
+        items: [fm-claude-code, fm-ai-agent-workflows]
         template: recommended_resources
 
 - id: resources
@@ -514,8 +514,8 @@
         template: multiple_options2_freeform
         parameters: { limit: 40 }
         chartOptions: { limit: 20 }
-        variants:
-            - template: hastags_spanish
+        # variants:
+        # - template: hastags_spanish
 
       # - id: martin_heidegger
       #   template: picks
@@ -536,7 +536,7 @@
         template: multiple_options2_combined
 
       - id: resources_resources
-        items: [fm-algorithms, fm-learning-paths]
+        items: [fm-algorithms, fm-frontend-system-design]
         template: recommended_resources
 
 - id: user_info
@@ -725,7 +725,7 @@
                       id: gender
 
       - id: user_info_resources_2
-        items: [fm-getting-a-job-v3, fm-free]
+        items: [fm-getting-a-job-v4, fm-interviewing-frontend-v2]
         template: recommended_resources
 
 - id: awards
@@ -823,17 +823,17 @@
       #   template: recommended_resources
 
       - id: awards_resources
-        items: [fm-award-winning-websites, fm-vanilla-js-apps]
+        items: [fm-winning-websites]
         template: recommended_resources
 
 - id: conclusion
   path: /conclusion
   blocks:
-      - id: conclusion_daniel_roe
+      - id: conclusion_sacha_greif
         template: conclusion
         variables:
-            author: daniel_roe
-            entities: '"daniel_roe"'
+            author: sacha_greif
+            entities: '"sacha_greif"'
 
       - id: conclusion_newsletter
         blockType: NewsletterBlock
