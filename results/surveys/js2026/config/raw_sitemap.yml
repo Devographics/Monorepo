@@ -751,42 +751,42 @@
             - id: tool_usage_delta_award
               template: award
               awards:
-                  - id: vitest
-                    value: '+14%'
                   - id: playwright
-                    value: '+14%'
-                  - id: turbopack
-                    value: '+9%'
+                    value: '+22%'
+                  - id: vitest
+                    value: '+21%'
+                  - id: rolldown
+                    value: '+21%'
 
             - id: tool_satisfaction_award
               template: award
               awards:
-                  - id: vite
-                    value: '98%'
-                  - id: vitest
-                    value: '97%'
-                  - id: hono
-                    value: '95%'
+                  - id: rolldown
+                    value: '100%'
+                  - id: elysia
+                    value: '100%'
+                  - id: h3
+                    value: '100%'
 
             - id: tool_interest_award
               template: award
               awards:
                   - id: vitest
-                    value: '83%'
-                  - id: rolldown
-                    value: '80%'
+                    value: '74%'
                   - id: playwright
-                    value: '76%'
+                    value: '71%'
+                  - id: vite
+                    value: '67%'
 
-            - id: most_write_ins_award
-              template: award
-              awards:
-                  - id: fnm
-                    value: '319'
-                  - id: tanstack_start
-                    value: '235'
-                  - id: oxlint
-                    value: '123'
+            # - id: most_write_ins_award
+            #   template: award
+            #   awards:
+            #       - id: fnm
+            #         value: '319'
+            #       - id: tanstack_start
+            #         value: '235'
+            #       - id: oxlint
+            #         value: '123'
 
             # - id: most_commented_feature_award
             #   template: award
@@ -802,11 +802,11 @@
               template: award
               awards:
                   - id: nextjs
-                    value: 69
+                    value: 16
                   - id: webpack
-                    value: 59
-                  - id: react
-                    value: 51
+                    value: 15
+                  - id: svelte
+                    value: 13
 
             # - id: most_loved_tool_award
             #   template: award
