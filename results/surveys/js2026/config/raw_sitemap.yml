@@ -736,7 +736,7 @@
       - id: awards
         template: awards
         variables:
-            entities: '"vite", "playwright", "turbopack", "vitest", "hono", "rolldown", "fnm", "oxlint", "tanstack_start", "nextjs", "react", "webpack"'
+            entities: '"playwright", "vitest",  "rolldown", "elysia", "h3", "vite", "nextjs", "webpack", "svelte"'
         awards:
             # - id: feature_adoption_delta_award
             #   template: award
